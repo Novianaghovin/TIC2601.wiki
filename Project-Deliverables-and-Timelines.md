@@ -1,4 +1,4 @@
-## Project Deliverables and Timelines
+
 This page outlines key deliverables and timelines for the project, ensuring structured progress and accountability among all members throughout the project phases. The current project stage will be at the top, while details of the completed phases collapsed below for easy viewing.  
 
 ###  Phase 2: Database Design [Current] 
