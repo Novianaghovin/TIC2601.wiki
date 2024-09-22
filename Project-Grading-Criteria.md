@@ -10,7 +10,7 @@
 <details>
   <summary>Project Proposal</summary>
 
-  ### Report must include:
+  **Report must include:**  
   (i) the problem domain,  
   (ii) the proposed use cases for the web application  
 
@@ -18,8 +18,8 @@
 
 <details open>
 <summary> Database Design Report </summary>  
-
-  ### Report must include:
+  
+  **Report must include:**  
   1. Diagrams  
  * ER Diagram (ERD)
  * Relational schema (the below 2 styles are acceptable)  
@@ -32,7 +32,7 @@
      * There should be a logical explanation for any trade-offs made, such as handling of complex relationships or avoiding normalization in certain cases (Normalization based on today's lecture)
 
 
-  ### General Guidelines:
+  **General Guidelines:**  
   ```js
 * The professor will primarily focus on how well our diagram ties back to the business scenario. If anything in the diagram is unclear or needs more detail, the written explanations will be used for clarification (see above point #2)  
 * It's crucial that our database design aligns with the business context and follows the concepts taught in lectures.  
