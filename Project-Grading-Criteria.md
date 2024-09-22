@@ -34,7 +34,8 @@
 
   **General Guidelines:**  
   ```js
-* The professor will primarily focus on how well our diagram ties back to the business scenario. If anything in the diagram is unclear or needs more detail, the written explanations will be used for clarification (see above point #2)  
+* The professor will primarily focus on how well our diagram ties back to the business scenario.  
+If anything in the diagram is unclear or needs more detail, the written explanations will be used for clarification (see above point #2)  
 * It's crucial that our database design aligns with the business context and follows the concepts taught in lectures.  
 * Note: We can modify the database design after submitting the report in Week 9 without affecting our final report grade.
 
