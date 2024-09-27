@@ -5,9 +5,9 @@ This page outlines key deliverables and timelines for the project, ensuring stru
 **Submission deadline on Canvas: 18 Oct 2024, 2359**
 Task | Description | Start Date | End Date | Assigned to | Status |
 -----|-------------|------------|----------|-------------|--------|
-ER Diagram | [Draft 1] Identify the main entities and its relationships and draft on Miro | 21-Sep-24 | 27-Sep-24 | YK, YY, JH | In Progress |
-ER Diagram | Document the ERD components, explaining entities, attributes, and relationships | 21-Sep-24 | 27-Sep-24 | YK, YY, JH | In Progress |
-ER Diagram | Review ERD and provide feedback on Miro | 28-Sep-24 | 29-Sep-24 | YK, NG | Not Started |
+ER Diagram | [Draft 1] Identify the main entities and its relationships and draft on Miro | 21-Sep-24 | 27-Sep-24 | YK, YY, JH | Completed |
+ER Diagram | Document the ERD components, explaining entities, attributes, and relationships | 21-Sep-24 | 27-Sep-24 | YK, YY, JH | Completed |
+ER Diagram | Review ERD and provide feedback on Miro | 28-Sep-24 | 29-Sep-24 | YK, NG | In Progress |
 ER Diagram | [Draft 2] Refine ERD based on feedback | 29-Sep-24 | 01-Oct-24 | All | Not Started |
 Project Consultation | [TBC] Share 2nd draft to gather feedback from Prof | 04-Oct-24 | 04-Oct-24 | All | Not Started |
 Database Schema Documentation | Based on ERD Draft 2, outline tables, fields, data types, and constraints. Translate into relational schema | 04-Oct-24 | 08-Oct-24 | TBC | Not Started |
