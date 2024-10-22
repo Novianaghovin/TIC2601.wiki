@@ -24,9 +24,10 @@ ERD Normalization | Refine the ER diagram to enhance clarity and readability by 
 Relational Schema & ERD Normalization | Review Relational Schema and ERD (after Normalization), provide feedback on Miro | 13-Oct-24 | 13-Oct-24 | YY, JH | Completed |
 Finalize Report | Take in feedback and Prepare the final version of the database report for submission | 14-Oct-24 | 15-Oct-24 | TBC | Completed |
 Project Consultation | [Optional] Q&A or gather feedback from Prof | 15-Oct-24 | 16-Oct-24 | All | Completed |
-
+<body>
 <a href="https://miro.com/app/board/uXjVLZILs3Q=/?share_link_id=899078894893">ER Diagram </a>
 <a href="https://miro.com/app/board/uXjVLV_eDPE=/">Relational Schema</a>
+</body>
 
 ###  Phase 1: Project Proposal
 **Submission deadline on Canvas: 13 Sep 2024, 2359**
