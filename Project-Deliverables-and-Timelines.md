@@ -8,7 +8,7 @@ Task | Description | Start Date | End Date | Assigned to | Status |
 ER Diagram | [Draft 1] Identify the main entities and its relationships and draft on Miro | 21-Sep-24 | 27-Sep-24 | YY, JH | Completed |
 ER Diagram | [Draft 1] Document the ERD components, explaining entities, attributes, and relationships | 21-Sep-24 | 27-Sep-24 | YY, JH | Completed |
 ER Diagram | Review ERD and provide feedback on Miro | 28-Sep-24 | 29-Sep-24 | YK, NG | Completed |
-ER Diagram | [Draft 2] Refine ERD based on feedback | 08-Oct-24 | 12-Oct-24 | YY, JH | In Progress |
+ER Diagram | [Draft 2] Refine ERD based on feedback | 08-Oct-24 | 12-Oct-24 | YY, JH | Completed |
 Project Documentation | Based on ERD Draft 2, build the documentation for project report | 08-Oct-24 | 12-Oct-24 | YY, JH | Completed |
 Relational Schema | Based on ERD Draft 2, translate into relational schema (outline tables, attributes, data types, and constraints) | 08-Oct-24 | 12-Oct-24 | YK, NG | Completed |
 ERD Normalization | Refine the ER diagram to enhance clarity and readability by applying NF. Document the Normalization rules | 08-Oct-24 | 12-Oct-24 | YK, NG | Completed |
